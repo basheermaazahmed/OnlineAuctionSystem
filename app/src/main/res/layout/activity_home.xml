@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/home_bg"
+        android:scaleType="centerCrop" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <ImageView
+                android:layout_width="140dp"
+                android:layout_height="140dp"
+                android:layout_gravity="center"
+                android:src="@drawable/auction_logo" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Online Auction System"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Welcome User"
+                android:textSize="20sp"
+                android:textColor="#FFFFFF"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp" />
+
+            <Button
+                android:id="@+id/btnViewProducts"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="View Products"
+                android:layout_marginTop="30dp"
+                android:background="@drawable/button_border"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnMyBids"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="My Bids"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/button_border"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnWinners"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🏆 Winners"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/button_border"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnProfile"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Profile"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/button_border"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnAbout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="About Project"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/button_border"
+                android:textColor="#FFFFFF" />
+            <Button
+                android:id="@+id/btnUnsold"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Unsold Items"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/button_border"
+                android:textColor="#FFFFFF" />
+            <Button
+                android:id="@+id/btnLogout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Logout"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/button_border"
+                android:textColor="#FFFFFF" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</FrameLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/tvWinnerInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="18sp" />
+    <Button
+        android:id="@+id/btnDeclare"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="DECLARE WINNER"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/button_border"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>
